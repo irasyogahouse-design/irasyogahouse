@@ -182,7 +182,7 @@ function Home() {
               </div>
               <div className="flex items-center gap-2 text-xs font-medium text-[#142F1C]">
                 <Languages className="size-4 text-[#285732] shrink-0" />
-                <span>Eng / Hin / Mar</span>
+                <span>Eng / Hin</span>
               </div>
             </div>
           </div>
