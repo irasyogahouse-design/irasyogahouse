@@ -22,7 +22,7 @@ export const siteUrl = "https://irasyogahouse.vercel.app";
 export const studio = {
   name: "IRA's yoga house",
   phone: "+91 78755 99173",
-  email: "yogsagar66@gmail.com",
+  email: "irasyogahouse@gmail.com",
   address: "Pune, Maharashtra",
   hours: "Mon – Sat: 6:30 AM – 8:30 PM | Sun: 8:00 AM – 1:00 PM",
   whatsappNumber: "917875599173",
