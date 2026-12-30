@@ -24,9 +24,9 @@ export const Route = createFileRoute("/schedule")({
         content:
           "Batch timings and timetable updates for IRA's yoga house. Reserve your spot in an upcoming morning or evening batch.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/schedule" },
+      { property: "og:url", content: "https://irasyogahouse.com/schedule" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Class Schedule & Timings — IRA's yoga house" },
       {
@@ -34,9 +34,9 @@ export const Route = createFileRoute("/schedule")({
         content:
           "Batch timings and timetable updates for IRA's yoga house. Reserve your spot in an upcoming morning or evening batch.",
       },
-      { name: "twitter:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { name: "twitter:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/schedule" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/schedule" }],
   }),
   component: SchedulePage,
 });

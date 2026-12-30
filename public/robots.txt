@@ -46,4 +46,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 # XML Sitemap
-Sitemap: https://irasyogahouse.vercel.app/sitemap.xml
+Sitemap: https://irasyogahouse.com/sitemap.xml

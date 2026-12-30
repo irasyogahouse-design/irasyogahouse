@@ -17,7 +17,7 @@ import suryaNamaskar from "@/assets/surya-namaskar.jpg";
  * EDITABLE STUDIO DETAILS — replace placeholders with real information.
  * Leave whatsappNumber empty until a real number (international format, digits only) is available.
  */
-export const siteUrl = "https://irasyogahouse.vercel.app";
+export const siteUrl = "https://irasyogahouse.com";
 
 export const studio = {
   name: "IRA's yoga house",

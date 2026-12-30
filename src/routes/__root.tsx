@@ -101,7 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Geist:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap",
       },
       { rel: "stylesheet", href: appCss },
-      { rel: "canonical", href: "https://irasyogahouse.vercel.app/" },
+      { rel: "canonical", href: "https://irasyogahouse.com/" },
       { rel: "icon", type: "image/png", href: "/favicon.png" },
       { rel: "apple-touch-icon", href: "/favicon.png" },
       { rel: "alternate icon", href: "/favicon.ico" },
@@ -118,13 +118,13 @@ const studioSchema = {
   "@graph": [
     {
       "@type": "YogaStudio",
-      "@id": "https://irasyogahouse.vercel.app/#studio",
+      "@id": "https://irasyogahouse.com/#studio",
       name: "IRA's yoga house",
       alternateName: ["IRA's Yoga Sanctuary", "IRA Yoga House"],
       description:
         "Authentic, unhurried yoga sanctuary offering small-batch Hatha yoga, Ashtanga sequences, restorative Pranayama breathwork, meditation, and school & college campus wellness workshops.",
-      url: "https://irasyogahouse.vercel.app",
-      logo: "https://irasyogahouse.vercel.app/favicon.png",
+      url: "https://irasyogahouse.com",
+      logo: "https://irasyogahouse.com/favicon.png",
       priceRange: "$$",
       openingHoursSpecification: [
         {
@@ -212,12 +212,12 @@ const studioSchema = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://irasyogahouse.vercel.app/#website",
-      url: "https://irasyogahouse.vercel.app",
+      "@id": "https://irasyogahouse.com/#website",
+      url: "https://irasyogahouse.com",
       name: "IRA's yoga house",
       description: "Authentic Yoga & Breathwork Sanctuary",
       publisher: {
-        "@id": "https://irasyogahouse.vercel.app/#studio",
+        "@id": "https://irasyogahouse.com/#studio",
       },
     },
   ],

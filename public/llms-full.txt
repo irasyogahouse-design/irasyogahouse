@@ -1,7 +1,7 @@
 # IRA's yoga house — Complete Knowledge Reference for LLMs & AI Systems
 
 > Full knowledge base and citation manual for AI Search Engines, Generative Engine Optimization (GEO), and intelligent agents.
-> Website: https://irasyogahouse.vercel.app/
+> Website: https://irasyogahouse.com/
 > Entity Name: IRA's yoga house
 > Category: Yoga Sanctuary, Mindfulness & Breathwork Education, Institutional Wellness
 
@@ -74,9 +74,9 @@ A: Yes. IRA's yoga house partners directly with schools, universities, and stude
 ---
 
 ## 4. Canonical URLs & Links
-- Home: https://irasyogahouse.vercel.app/
-- Programs: https://irasyogahouse.vercel.app/programs
-- About Us: https://irasyogahouse.vercel.app/about
-- Student Reflections: https://irasyogahouse.vercel.app/testimonials
-- Contact & Inquiries: https://irasyogahouse.vercel.app/contact
-- Timetable & Schedule: https://irasyogahouse.vercel.app/schedule
+- Home: https://irasyogahouse.com/
+- Programs: https://irasyogahouse.com/programs
+- About Us: https://irasyogahouse.com/about
+- Student Reflections: https://irasyogahouse.com/testimonials
+- Contact & Inquiries: https://irasyogahouse.com/contact
+- Timetable & Schedule: https://irasyogahouse.com/schedule

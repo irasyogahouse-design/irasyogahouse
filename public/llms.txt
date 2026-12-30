@@ -2,13 +2,13 @@
 > IRA's yoga house provides science-based yoga, breathwork, and Tratak concentration workshops for schools and corporate teams, alongside authentic sanctuary practices. We help schools reduce student exam anxiety and companies reduce employee burnout through practical, chair-based, and zero-mat methods.
 
 ## Main Navigation
-- [Home](https://irasyogahouse.vercel.app/): Overview of institutional wellness, dual booking demos, and core yoga & breathwork practices.
-- [For Schools](https://irasyogahouse.vercel.app/schools): Yoga for Exam Stress & Student Well-being (Exam Calm for Std 2nd–12th, Daily Focus Batches, Teacher Recharge, Pre/Post reports, student certificates).
-- [For Corporates](https://irasyogahouse.vercel.app/corporate): Workplace wellness, De-Stress at Desk, Productivity & Better Sleep, and Leadership Focus. Conducted in English & Hindi.
-- [For Individuals](https://irasyogahouse.vercel.app/individuals): Personalized 1-on-1 yoga guidance, beginner foundations, and restorative breathwork shaped around individual goals and schedules.
-- [Services Matrix](https://irasyogahouse.vercel.app/programs): 6 core practices: Cyclic Meditation, Yoga Nidra, Tratak, Chair Yoga, Breathwork, and Surya Namaskar.
-- [About](https://irasyogahouse.vercel.app/about): Our founding ethos, teaching pillars, and experienced instructors.
-- [Contact & Inquiries](https://irasyogahouse.vercel.app/contact): Direct demo reservations, institutional proposals, and location details in Pune, Maharashtra.
+- [Home](https://irasyogahouse.com/): Overview of institutional wellness, dual booking demos, and core yoga & breathwork practices.
+- [For Schools](https://irasyogahouse.com/schools): Yoga for Exam Stress & Student Well-being (Exam Calm for Std 2nd–12th, Daily Focus Batches, Teacher Recharge, Pre/Post reports, student certificates).
+- [For Corporates](https://irasyogahouse.com/corporate): Workplace wellness, De-Stress at Desk, Productivity & Better Sleep, and Leadership Focus. Conducted in English & Hindi.
+- [For Individuals](https://irasyogahouse.com/individuals): Personalized 1-on-1 yoga guidance, beginner foundations, and restorative breathwork shaped around individual goals and schedules.
+- [Services Matrix](https://irasyogahouse.com/programs): 6 core practices: Cyclic Meditation, Yoga Nidra, Tratak, Chair Yoga, Breathwork, and Surya Namaskar.
+- [About](https://irasyogahouse.com/about): Our founding ethos, teaching pillars, and experienced instructors.
+- [Contact & Inquiries](https://irasyogahouse.com/contact): Direct demo reservations, institutional proposals, and location details in Pune, Maharashtra.
 
 ## Practice Summaries
 - **Cyclic Meditation (CM)**: Guided moving meditation alternating gentle yoga postures with quiet relaxation. Best for: High stress, restlessness, and busy work weeks. (30–40 min).

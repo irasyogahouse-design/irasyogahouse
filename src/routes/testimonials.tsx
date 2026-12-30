@@ -24,9 +24,9 @@ export const Route = createFileRoute("/testimonials")({
         content:
           "Practitioner reflections from IRA's yoga house. Reach out to share your experience or book an introductory session.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/testimonials" },
+      { property: "og:url", content: "https://irasyogahouse.com/testimonials" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Student Reflections — IRA's yoga house" },
       {
@@ -34,9 +34,9 @@ export const Route = createFileRoute("/testimonials")({
         content:
           "Practitioner reflections from IRA's yoga house. Reach out to share your experience or book an introductory session.",
       },
-      { name: "twitter:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { name: "twitter:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/testimonials" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/testimonials" }],
   }),
   component: Testimonials,
 });

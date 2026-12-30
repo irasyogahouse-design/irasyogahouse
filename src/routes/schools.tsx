@@ -67,11 +67,11 @@ export const Route = createFileRoute("/schools")({
         content:
           "Simple, science-based yoga for schools. Exam Calm, Daily Focus Batches, and Teacher Recharge with zero mats required.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/schools" },
+      { property: "og:url", content: "https://irasyogahouse.com/schools" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/campus.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/campus.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/schools" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/schools" }],
   }),
   component: SchoolsPage,
 });

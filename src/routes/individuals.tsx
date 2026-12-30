@@ -45,11 +45,11 @@ export const Route = createFileRoute("/individuals")({
         content:
           "Unhurried breath and mindful movement for real everyday strength. Dedicated 1-on-1 guidance and beginner small batches with no pressure.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/individuals" },
+      { property: "og:url", content: "https://irasyogahouse.com/individuals" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/personal.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/personal.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/individuals" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/individuals" }],
   }),
   component: IndividualsPage,
 });

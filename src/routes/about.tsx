@@ -12,11 +12,11 @@ const aboutSchema = {
   name: "About IRA's yoga house",
   description:
     "The founding ethos, mindful teaching principles, and teacher philosophy behind IRA's yoga house.",
-  url: "https://irasyogahouse.vercel.app/about",
+  url: "https://irasyogahouse.com/about",
   mainEntity: {
     "@type": "YogaStudio",
     name: "IRA's yoga house",
-    url: "https://irasyogahouse.vercel.app",
+    url: "https://irasyogahouse.com",
     foundingLocation: "India",
   },
 };
@@ -41,9 +41,9 @@ export const Route = createFileRoute("/about")({
         content:
           "Discover the patient, breath-led approach behind IRA's yoga house for schools, teams, and everyday practitioners.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/about" },
+      { property: "og:url", content: "https://irasyogahouse.com/about" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/pranayama.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/pranayama.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "About Our Philosophy & Sanctuary — IRA's yoga house" },
       {
@@ -51,9 +51,9 @@ export const Route = createFileRoute("/about")({
         content:
           "Discover the patient, breath-led approach behind IRA's yoga house for schools, teams, and everyday practitioners.",
       },
-      { name: "twitter:image", content: "https://irasyogahouse.vercel.app/assets/pranayama.jpg" },
+      { name: "twitter:image", content: "https://irasyogahouse.com/assets/pranayama.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/about" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/about" }],
     scripts: [
       {
         type: "application/ld+json",

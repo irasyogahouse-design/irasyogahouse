@@ -1,6 +1,6 @@
 # Generative Engine Optimization (GEO) & AI Search Analysis
 
-**Domain**: [https://irasyogahouse.vercel.app](https://irasyogahouse.vercel.app)  
+**Domain**: [https://irasyogahouse.com](https://irasyogahouse.com)  
 **Entity**: IRA's yoga house  
 **Date**: November 2, 2026  
 **Audited Against**: `seo-geo`, `seo-snippet-hunter`, `business-website-setup`, `seo-meta-optimizer`, `seo-authority-builder`
@@ -42,7 +42,7 @@ All critical generative AI search crawlers are explicitly granted indexation acc
 | `ClaudeBot`         | Anthropic    | Claude Search & agentic lookup                | **Allowed (`/`)** |
 | `Applebot-Extended` | Apple        | Apple Intelligence search features            | **Allowed (`/`)** |
 
-**Sitemap Reference**: `https://irasyogahouse.vercel.app/sitemap.xml`
+**Sitemap Reference**: `https://irasyogahouse.com/sitemap.xml`
 
 ---
 
@@ -50,13 +50,13 @@ All critical generative AI search crawlers are explicitly granted indexation acc
 
 Two dedicated, standard machine-readable files are published at the root:
 
-1. **[`/llms.txt`](https://irasyogahouse.vercel.app/llms.txt)**:
+1. **[`/llms.txt`](https://irasyogahouse.com/llms.txt)**:
    - High-signal summary designed for zero-latency LLM agent lookup.
    - Core philosophy: Unhurried sanctuary, small batches, nervous system regulation.
    - Direct definitions for Hatha, Ashtanga, Pranayama, Meditation, Beginner Foundations, and School & College sessions.
    - Direct, self-contained answers to top search queries (flexibility, desk pain, anxiety, campus workshops).
 
-2. **[`/llms-full.txt`](https://irasyogahouse.vercel.app/llms-full.txt)**:
+2. **[`/llms-full.txt`](https://irasyogahouse.com/llms-full.txt)**:
    - Comprehensive entity manual and syllabus reference for AI agents.
    - Detailed curricula for all 7 practice tracks.
    - Complete FAQ matrix formatted for multi-hop RAG (Retrieval-Augmented Generation).
@@ -86,8 +86,8 @@ Every core page features self-contained, 40-60 word direct-answer blocks enginee
 A multi-layered semantic graph covers the entire domain:
 
 1. **Root (`src/routes/__root.tsx`)**:
-   - `YogaStudio` schema (`@id: https://irasyogahouse.vercel.app/#studio`): Complete entity profile with 7 offer catalog items, operating hours, logo, and pricing tier.
-   - `WebSite` schema (`@id: https://irasyogahouse.vercel.app/#website`): Publisher relationship to the studio.
+   - `YogaStudio` schema (`@id: https://irasyogahouse.com/#studio`): Complete entity profile with 7 offer catalog items, operating hours, logo, and pricing tier.
+   - `WebSite` schema (`@id: https://irasyogahouse.com/#website`): Publisher relationship to the studio.
 2. **Homepage (`src/routes/index.tsx`)**:
    - `FAQPage` schema: Fully structured Q&A matching user queries (flexibility, clothing, joint stiffness, online vs studio, school/college sessions).
 3. **Programs (`src/routes/programs.tsx`)**:
@@ -107,12 +107,12 @@ All 6 routes implement 100% canonical tags, calibrated character counts, OpenGra
 
 | Route           | Canonical URL                                   | Meta Title (Chars) | Meta Description (Chars) |     OpenGraph Image     |
 | :-------------- | :---------------------------------------------- | :----------------: | :----------------------: | :---------------------: |
-| `/`             | `https://irasyogahouse.vercel.app/`             |         58         |           158            |   `/assets/hero.jpg`    |
-| `/programs`     | `https://irasyogahouse.vercel.app/programs`     |         53         |           151            |   `/assets/hero.jpg`    |
-| `/about`        | `https://irasyogahouse.vercel.app/about`        |         51         |           154            | `/assets/pranayama.jpg` |
-| `/testimonials` | `https://irasyogahouse.vercel.app/testimonials` |         48         |           159            |   `/assets/hero.jpg`    |
-| `/contact`      | `https://irasyogahouse.vercel.app/contact`      |         45         |           151            |   `/assets/hero.jpg`    |
-| `/schedule`     | `https://irasyogahouse.vercel.app/schedule`     |         44         |           156            |   `/assets/hero.jpg`    |
+| `/`             | `https://irasyogahouse.com/`             |         58         |           158            |   `/assets/hero.jpg`    |
+| `/programs`     | `https://irasyogahouse.com/programs`     |         53         |           151            |   `/assets/hero.jpg`    |
+| `/about`        | `https://irasyogahouse.com/about`        |         51         |           154            | `/assets/pranayama.jpg` |
+| `/testimonials` | `https://irasyogahouse.com/testimonials` |         48         |           159            |   `/assets/hero.jpg`    |
+| `/contact`      | `https://irasyogahouse.com/contact`      |         45         |           151            |   `/assets/hero.jpg`    |
+| `/schedule`     | `https://irasyogahouse.com/schedule`     |         44         |           156            |   `/assets/hero.jpg`    |
 
 ---
 
@@ -131,13 +131,13 @@ To achieve #1 local ranking and perpetual AI citations:
 
 1. **Google Business Profile (GBP)**:
    - Claim the Google Business Profile matching Name: **IRA's yoga house** and verify the physical studio address once ready.
-   - Match website URL: `https://irasyogahouse.vercel.app`.
+   - Match website URL: `https://irasyogahouse.com`.
 2. **Submit Sitemap to Google Search Console**:
-   - Add property `https://irasyogahouse.vercel.app` in [Google Search Console](https://search.google.com/search-console).
-   - Submit sitemap: `https://irasyogahouse.vercel.app/sitemap.xml`.
+   - Add property `https://irasyogahouse.com` in [Google Search Console](https://search.google.com/search-console).
+   - Submit sitemap: `https://irasyogahouse.com/sitemap.xml`.
 3. **Bing Webmaster Tools & IndexNow**:
    - Submit sitemap to Bing Webmaster Tools to immediately seed Bing Copilot.
 4. **Collect Real Google & Local Directory Reviews**:
    - Prompt new practitioners after their 3rd class to leave an authentic review mentioning specific benefits (e.g. _"relieved my desk back pain"_, _"patient breathing guidance"_).
 5. **Campus & School Partnerships**:
-   - Announce school and college workshops on LinkedIn and local educational forums linking back to `https://irasyogahouse.vercel.app/programs#campus`.
+   - Announce school and college workshops on LinkedIn and local educational forums linking back to `https://irasyogahouse.com/programs#campus`.

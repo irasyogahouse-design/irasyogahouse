@@ -86,9 +86,9 @@ export const Route = createFileRoute("/")({
         content:
           "Simple, science-based yoga, breathwork and tratak that improves exam results and team productivity. No mats, no jargon.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/" },
+      { property: "og:url", content: "https://irasyogahouse.com/" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
@@ -99,9 +99,9 @@ export const Route = createFileRoute("/")({
         content:
           "Simple, science-based yoga, breathwork and tratak that improves exam results and team productivity. No mats, no jargon.",
       },
-      { name: "twitter:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { name: "twitter:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/" }],
     scripts: [
       {
         type: "application/ld+json",

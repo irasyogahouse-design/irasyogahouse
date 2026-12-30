@@ -43,11 +43,11 @@ export const Route = createFileRoute("/corporate")({
         content:
           "Help your team ease screen fatigue, neck tension, and workday stress. No mats needed, practical seated sessions.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/corporate" },
+      { property: "og:url", content: "https://irasyogahouse.com/corporate" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/personal.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/personal.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/corporate" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/corporate" }],
   }),
   component: CorporatePage,
 });

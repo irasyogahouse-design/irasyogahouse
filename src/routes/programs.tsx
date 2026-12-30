@@ -31,7 +31,7 @@ const programsSchema = {
       provider: {
         "@type": "YogaStudio",
         name: "IRA's yoga house",
-        url: "https://irasyogahouse.vercel.app",
+        url: "https://irasyogahouse.com",
       },
       educationalLevel: p.level,
     },
@@ -58,9 +58,9 @@ export const Route = createFileRoute("/programs")({
         content:
           "Seven unhurried ways to practise — from beginner-friendly foundations and restorative breathwork to dynamic flow and school campus sessions.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/programs" },
+      { property: "og:url", content: "https://irasyogahouse.com/programs" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Yoga Classes & Breathwork Programs — IRA's yoga house" },
       {
@@ -68,9 +68,9 @@ export const Route = createFileRoute("/programs")({
         content:
           "Seven unhurried ways to practise — from beginner-friendly foundations and restorative breathwork to dynamic flow and school campus sessions.",
       },
-      { name: "twitter:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { name: "twitter:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/programs" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/programs" }],
     scripts: [
       {
         type: "application/ld+json",

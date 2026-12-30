@@ -8,11 +8,11 @@ const contactSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
   name: "Contact IRA's yoga house",
-  url: "https://irasyogahouse.vercel.app/contact",
+  url: "https://irasyogahouse.com/contact",
   mainEntity: {
     "@type": "YogaStudio",
     name: "IRA's yoga house",
-    url: "https://irasyogahouse.vercel.app",
+    url: "https://irasyogahouse.com",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer service",
@@ -41,9 +41,9 @@ export const Route = createFileRoute("/contact")({
         content:
           "Connect with IRA's yoga house. Inquire about class batches, private guidance, or school & college campus sessions.",
       },
-      { property: "og:url", content: "https://irasyogahouse.vercel.app/contact" },
+      { property: "og:url", content: "https://irasyogahouse.com/contact" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { property: "og:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Contact & Class Inquiries — IRA's yoga house" },
       {
@@ -51,9 +51,9 @@ export const Route = createFileRoute("/contact")({
         content:
           "Connect with IRA's yoga house. Inquire about class batches, private guidance, or school & college campus sessions.",
       },
-      { name: "twitter:image", content: "https://irasyogahouse.vercel.app/assets/hero.jpg" },
+      { name: "twitter:image", content: "https://irasyogahouse.com/assets/hero.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://irasyogahouse.vercel.app/contact" }],
+    links: [{ rel: "canonical", href: "https://irasyogahouse.com/contact" }],
     scripts: [
       {
         type: "application/ld+json",
