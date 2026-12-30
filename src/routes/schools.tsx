@@ -84,10 +84,10 @@ function SchoolsPage() {
       <PageHero
         eyebrow="For Schools & Colleges"
         title="Yoga for Exam Stress & Student Well-being"
-        intro="Simple, science-based yoga, breathwork, and Tratak designed for Std 2nd to 12th students and faculty. Zero mats, zero confusing jargon — just practical calm that improves academic performance."
+        intro="Simple yoga, breathwork, and Tratak designed for Std 2nd to 12th students and faculty. No mats required — just practical practices to support focus and calm."
         image={schoolsHero}
         imageAlt="Indian high school and college students practicing calming breathwork and focus in a classroom"
-        quote="Measured calm before prelims, board exams, and daily study."
+        quote="Steady calm before prelims, board exams, and daily study."
         quoteAuthor="Student Wellness Program"
       >
         <div className="flex flex-wrap items-center gap-3">
@@ -144,8 +144,8 @@ function SchoolsPage() {
                 poor classroom attention, and rounded desk posture.
               </p>
               <p className="mt-3 text-base leading-relaxed text-[#4E5C48]">
-                We bring proven, practical tools that students can use directly at their desks or
-                before entering the exam hall — restoring calm within 2 minutes.
+                We share simple, practical tools that students can use directly at their desks or
+                before entering the exam hall to pause, breathe, and regain focus.
               </p>
             </div>
 
@@ -154,7 +154,7 @@ function SchoolsPage() {
               <div className="flex items-center gap-3">
                 <CheckCircle2 className="size-5 text-[#285732] shrink-0" />
                 <span className="text-sm font-semibold text-[#142F1C]">
-                  Zero mats or school uniform changes required
+                  No mats or school uniform changes required
                 </span>
               </div>
               <div className="flex items-center gap-3">

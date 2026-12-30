@@ -90,7 +90,7 @@ function Programs() {
       <PageHero
         eyebrow="Our Practice Pathways"
         title="Pathways to Restore Body & Mind"
-        intro="Whether you are seeking high-impact wellness sessions for your school or corporate team, or deepening a steady personal practice, our science-based methods deliver measurable calm."
+        intro="Whether you are looking for practical wellness sessions for your school or team, or building a steady personal practice, our classes keep things simple and approachable."
         image={heroImg}
         imageAlt="Practitioner in a serene sunlit yoga sanctuary"
         quote="Unhurried breath and mindful movement for real everyday strength."

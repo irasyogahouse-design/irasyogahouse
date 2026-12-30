@@ -15,7 +15,6 @@ import { CertificateMockup } from "@/components/certificate-mockup";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/layout";
 import { useBooking } from "@/components/booking";
-import { TestimonialCarousel } from "@/components/testimonial-carousel";
 import { ServicesSection } from "@/components/services-section";
 import { BotanicalBackground } from "@/components/botanical-background";
 import {
@@ -31,11 +30,11 @@ import forest from "@/assets/forest.jpg";
 export const faqs = [
   {
     q: "Do students or employees need yoga mats or special clothing?",
-    a: "No! All our institutional programs — including Chair Yoga, Tratak, Exam Calm, and De-Stress at Desk — are designed to be performed directly on standard chairs or auditorium seats in school uniforms or professional corporate attire. Zero mats or athletic wear needed.",
+    a: "No. All our institutional programs — including Chair Yoga, Tratak, Exam Calm, and De-Stress at Desk — are designed to be performed directly on standard chairs or auditorium seats in school uniforms or regular office attire, with no mats or athletic wear needed.",
   },
   {
-    q: "How does Tratak and breathwork reduce exam anxiety?",
-    a: "Tratak calms the optic nerve and exercises the ciliary eye muscles, breaking the cognitive loop of panic. Combined with vagus-nerve activating Pranayama (Box Breathing & Bhramari), heart rate normalizes within 2 minutes and memory recall centers in the brain are restored.",
+    q: "How does Tratak and breathwork help with exam anxiety?",
+    a: "Tratak practices steady, calm gazing to give tired eyes and scattered attention a simple anchor. Paired with slow breathing techniques such as Box Breathing and Bhramari, it helps students pause, steady their breath, and settle nerves before studying or exams.",
   },
   {
     q: "What documentation does the school or company receive?",
@@ -43,7 +42,7 @@ export const faqs = [
   },
   {
     q: "What languages are the sessions conducted in?",
-    a: "Sessions can be seamlessly delivered in English, Hindi, or a bilingual mix depending on your student or employee preference.",
+    a: "Sessions can be delivered in English, Hindi, or a bilingual mix depending on your student or employee preference.",
   },
   {
     q: "Can we book a single trial demo session first?",
@@ -198,7 +197,7 @@ function Home() {
               {/* Desktop & Tablet: Our Signature Blurry Liquid Frosted Glass Pill (No Color Tint) */}
               <div className="liquid-glass-pill hidden sm:block absolute bottom-4 left-4 max-w-xs rounded-2xl p-4 sm:p-5">
                 <p className="font-['Cormorant_Garamond',Georgia,serif] italic text-base leading-snug text-[#142F1C]">
-                  “Measured calm before exams and high-stakes meetings.”
+                  “Steady calm before exams and high-stakes meetings.”
                 </p>
                 <p className="mt-1.5 text-[10px] uppercase tracking-wider text-[#777B50] font-bold">
                   — IRA&apos;s Yoga House
@@ -209,7 +208,7 @@ function Home() {
             {/* Mobile View: Clean Editorial Caption Below Image (Leaves Photo 100% Unobstructed, Zero White Badge) */}
             <div className="mt-3 text-center sm:hidden px-3">
               <p className="font-['Cormorant_Garamond',Georgia,serif] italic text-sm text-[#4E5C48]">
-                “Measured calm before exams and high-stakes meetings.”
+                “Steady calm before exams and high-stakes meetings.”
               </p>
               <p className="mt-0.5 text-[10px] uppercase tracking-wider text-[#777B50] font-semibold">
                 — IRA&apos;s Yoga House
@@ -274,8 +273,8 @@ function Home() {
                   Yoga at Workplace
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#4E5C48]">
-                  Zero mat desk yoga, burnout recovery, and sleep breathwork. Delivered in English
-                  &amp; Hindi.
+                  Seated desk yoga, burnout recovery, and sleep breathwork with no mats needed.
+                  Delivered in English &amp; Hindi.
                 </p>
               </div>
               <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-[#183820]">
@@ -301,7 +300,7 @@ function Home() {
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#4E5C48]">
                   Personalized 1-on-1 private attention and beginner-friendly small batches shaped
-                  around your body, goals, and daily schedule. Zero judgment.
+                  around your body, goals, and daily schedule.
                 </p>
               </div>
               <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-[#183820]">
@@ -313,24 +312,8 @@ function Home() {
         </div>
       </section>
 
-      {/* Services Section — 6 Cards in 2 Rows (Problem -> Solution) */}
+      {/* Services Section — 6 Cards in 2 Rows */}
       <ServicesSection />
-
-      {/* Testimonials */}
-      <section className="container-x py-14 sm:py-20 md:py-28">
-        <div className="flex flex-wrap items-end justify-between gap-6">
-          <SectionHeading
-            eyebrow="Real Feedback"
-            title="What educators, team leads & practitioners say"
-          />
-          <Button asChild variant="pillOutline" size="sm">
-            <Link to="/testimonials">Read more stories</Link>
-          </Button>
-        </div>
-        <div className="mt-8 sm:mt-12">
-          <TestimonialCarousel />
-        </div>
-      </section>
 
       {/* FAQ Section */}
       <section className="bg-[#F5EBDD]/60 py-14 sm:py-20 md:py-28 border-t border-[#B69A58]/30">
@@ -339,7 +322,7 @@ function Home() {
             eyebrow="Common Questions"
             title="Everything Principals & HR Managers ask before booking"
             center
-            intro="We make implementation frictionless, transparent, and completely customized to your schedule."
+            intro="Clear answers to help you plan a smooth session around your schedule."
           />
 
           <div className="mt-8 sm:mt-12 rounded-[2rem] border border-[#B69A58]/40 bg-[#FFFDF9] p-6 sm:p-10 shadow-bezel">
@@ -399,11 +382,11 @@ function Home() {
         <div className="absolute inset-0 -z-10 bg-[#142F1C]/85 backdrop-blur-[2px]" />
         <div className="container-x py-16 sm:py-24 text-center text-[#FFF8EC] md:py-32">
           <h2 className="mx-auto max-w-3xl text-4xl font-bold leading-tight sm:text-5xl md:text-6xl font-serif">
-            Ready to Bring Measurable Calm to Your Campus or Office?
+            Ready to Bring Practical Calm to Your Campus or Office?
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-[#F5EBDD] text-base sm:text-lg leading-relaxed">
-            Book an initial 30-to-60 minute demo session. We bring all materials, require no mats,
-            and deliver an unforgettable experience.
+            Book an introductory 30-to-60 minute demo session. We bring what is needed, require no
+            mats for seated formats, and keep the session relaxed and easy to follow.
           </p>
 
           <div className="mt-9 flex flex-wrap justify-center gap-4">

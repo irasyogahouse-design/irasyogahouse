@@ -17,7 +17,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { PageHero, SectionHeading } from "@/components/layout";
 import { useBooking } from "@/components/booking";
-import { packages, testimonials } from "@/data/site";
+import { packages } from "@/data/site";
 import personalHero from "@/assets/personal.jpg";
 
 export const Route = createFileRoute("/individuals")({
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/individuals")({
       {
         property: "og:description",
         content:
-          "Unhurried breath and mindful movement for real everyday strength. Dedicated 1-on-1 guidance and beginner small batches with zero judgment.",
+          "Unhurried breath and mindful movement for real everyday strength. Dedicated 1-on-1 guidance and beginner small batches with no pressure.",
       },
       { property: "og:url", content: "https://irasyogahouse.vercel.app/individuals" },
       { property: "og:type", content: "website" },
@@ -61,12 +61,12 @@ const individualPrograms = [
     badge: "Most Tailored",
     timing: "By Appointment • 60 MIN",
     description:
-      "Dedicated one-to-one coaching designed entirely around your body's anatomy, posture habits, and personal wellness goals. Ideal for targeted posture refinement, physical rehabilitation, or practitioners wanting focused attention without distractions.",
+      "Dedicated one-to-one coaching built around your body, posture habits, and personal goals. Ideal for targeted alignment, building a steady routine, or practicing with focused attention.",
     deliverables: [
-      "In-depth posture, spinal curvature & joint mobility assessment",
-      "Custom practice sequences safe for your specific biomechanics",
-      "Attentive 1-on-1 adjustments and safe modification cues",
-      "Personalized daily home practice & breathing routine",
+      "Individual posture and mobility check-in",
+      "Custom sequences adapted to your comfort and range of motion",
+      "Attentive 1-on-1 cues and practical modifications",
+      "Simple daily home practice and breathing routine",
     ],
   },
   {
@@ -75,12 +75,12 @@ const individualPrograms = [
     badge: "First-Timers",
     timing: "Small Batches • 60 MIN",
     description:
-      "A warm, pressure-free environment designed specifically for newcomers and those resuming practice after a hiatus. We deconstruct fundamental postures, breath mechanics, and safe alignment so you build confidence at your natural pace.",
+      "A welcoming, unhurried environment for newcomers and those returning after a break. We break down fundamental postures, breathing cues, and safe alignment so you build confidence at your own pace.",
     deliverables: [
-      "Zero intimidation — small batches where questions are welcomed",
-      "Essential foundation postures broken down step-by-step",
-      "Prop-assisted support using bolsters, cork blocks, and belts",
-      "Building joint flexibility and core stability safely",
+      "Small batches where questions are always welcome",
+      "Essential foundation postures taught step by step",
+      "Optional prop support when helpful for comfort",
+      "Gradual focus on mobility, balance, and steadiness",
     ],
   },
   {
@@ -89,12 +89,12 @@ const individualPrograms = [
     badge: "Stress & Sleep",
     timing: "Weekly Batches • 45 MIN",
     description:
-      "A calming sanctuary to gently down-regulate an overstimulated nervous system. Combining conscious diaphragmatic breathing with 20 minutes of guided Yoga Nidra, providing physiological recovery equivalent to 2 hours of deep sleep.",
+      "A calm evening session designed to help you slow down after a busy day. Slow breathing is paired with 20 minutes of guided Yoga Nidra to release tension and prepare the body for restful sleep.",
     deliverables: [
-      "Scientifically proven to reduce cortisol and quiet racing thoughts",
-      "Vagus nerve activation through rhythmic Anulom Vilom and Bhramari",
-      "Relieves chronic insomnia, evening restlessness, and mental fatigue",
-      "Comfortable lying-down practice with bolsters and eye pillows provided",
+      "Simple breathing practices to quiet racing thoughts",
+      "Gentle Anulom Vilom and Bhramari to encourage steady relaxation",
+      "Helpful for evening restlessness and tired minds",
+      "Comfortable seated or lying-down guided relaxation",
     ],
   },
   {
@@ -103,12 +103,12 @@ const individualPrograms = [
     badge: "Strength & Balance",
     timing: "Morning & Evening • 60–75 MIN",
     description:
-      "Classical postures held with patient breath awareness and intentional alignment. We prioritize joint safety and functional mobility over performative contortions, cultivating grounded physical strength that carries into everyday life.",
+      "Classical postures held with steady breath and attentive alignment. We prioritize joint comfort and functional mobility over extreme flexibility, building calm strength for everyday life.",
     deliverables: [
-      "Unhurried postures that build functional stamina and balance",
-      "Breath-to-movement synchronization that quiets mental chatter",
-      "Spinal decompression and relief for tight hips and lower back",
-      "Progressive sequencing respecting your body's daily energy levels",
+      "Steady postures that build strength and balance",
+      "Breath-to-movement rhythm that settles the mind",
+      "Gentle stretches for tight hips and lower back",
+      "Paced sequencing that respects your daily energy",
     ],
   },
 ];
@@ -116,23 +116,23 @@ const individualPrograms = [
 const pillarsOfPractice = [
   {
     icon: Smile,
-    title: "Zero Comparison, No Mirrors",
-    desc: "A warm sanctuary where your practice is internal. No competitive energy, no judging gaze — just comfortable, honest connection with your breath.",
+    title: "No Comparison, No Mirrors",
+    desc: "A comfortable setting where your practice stays your own. No competitive energy — just honest attention to your breath and body.",
   },
   {
     icon: Compass,
-    title: "Anatomy-First Adjustments",
-    desc: "Every human body is structurally distinct. Our experienced teachers offer mindful, respectful variations tailored to your spine and joints.",
+    title: "Body-First Adjustments",
+    desc: "Every body moves differently. Our teachers offer practical variations suited to your comfort and mobility.",
   },
   {
     icon: Feather,
-    title: "Premium Sanitized Props",
-    desc: "Natural cork bolsters, organic cotton straps, yoga blocks, and sanitized studio mats are provided for every session — no gear to carry.",
+    title: "Mats & Props Ready",
+    desc: "Clean mats and basic props are arranged for on-site mat sessions so you can arrive light.",
   },
   {
     icon: Activity,
     title: "Flexible Practice Modality",
-    desc: "Choose between intimate in-studio sessions in Pune or high-clarity live interactive online classes from the comfort of your home.",
+    desc: "Choose between in-studio sessions in Pune or live interactive online classes from home.",
   },
 ];
 
@@ -185,7 +185,7 @@ export function IndividualsPage() {
           </span>
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="size-3.5 text-[#285732]" />
-            Zero Intimidation Guarantee
+            Beginner Friendly
           </span>
         </div>
       </PageHero>
@@ -293,7 +293,8 @@ export function IndividualsPage() {
               Membership &amp; Session Passes
             </h2>
             <p className="mt-2 text-sm text-[#4E5C48]">
-              Transparent, commitment-free options that respect your rhythm. Mats, bolsters, and herbal tea always provided.
+              Flexible options that fit your schedule, with mats and basic props ready for on-site
+              sessions.
             </p>
           </div>
 
@@ -329,7 +330,7 @@ export function IndividualsPage() {
                     ))}
                     <li className="flex items-center gap-2 text-xs text-[#2D3A29]">
                       <CheckCircle2 className="size-3.5 text-[#285732]" />
-                      <span>Complimentary herbal infusion &amp; calm seating</span>
+                      <span>Quiet, welcoming space to settle in before class</span>
                     </li>
                   </ul>
                 </div>
@@ -347,27 +348,6 @@ export function IndividualsPage() {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Practitioner Story / Testimonial Spotlight */}
-      <section className="container-x py-14 sm:py-20">
-        <div className="rounded-3xl border border-[#B69A58]/30 bg-[#FFFDF9] p-8 sm:p-12 shadow-xs">
-          <div className="max-w-3xl mx-auto text-center">
-            <span className="text-xs font-semibold uppercase tracking-widest text-[#777B50]">
-              Practitioner Experience
-            </span>
-            <p className="mt-4 font-['Cormorant_Garamond',Georgia,serif] text-2xl sm:text-3xl italic leading-relaxed text-[#142F1C]">
-              &ldquo;The private sessions gave me the individual guidance I needed after a knee strain.
-              The teacher tailored each session to strengthen supporting muscles safely with zero judgment.&rdquo;
-            </p>
-            <div className="mt-6">
-              <span className="font-semibold text-sm text-[#183820]">Kavita M.</span>
-              <span className="block text-xs text-[#4E5C48] mt-0.5">
-                Personalized 1-on-1 Guidance Graduate
-              </span>
-            </div>
           </div>
         </div>
       </section>

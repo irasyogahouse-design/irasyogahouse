@@ -86,15 +86,15 @@ export const serviceSolutions: ServiceSolution[] = [
     oneLine: "Best for high stress, anger & employee burnout week",
     duration: "30–40 MIN",
     whatItIs:
-      "A guided moving meditation combining gentle yoga postures with deep bodily awareness. It systematically brings you from restless activity to profound physiological calm in recurring cycles.",
-    targetAudience: "Students before exams, corporate teams during burnout week",
-    outcome: "Instant calm, balanced heart rate, and improved emotional self-regulation.",
+      "A guided moving meditation combining gentle yoga postures with quiet awareness. It alternates slow movement with restful pauses to ease physical tension and settle a restless mind.",
+    targetAudience: "Students before exams, corporate teams during busy work weeks",
+    outcome: "Steadier breathing, eased tension, and a calmer mind.",
     benefits: [
-      "Rapidly breaks stress escalation loops",
-      "Combines slow mindful movement with sensory stillness",
-      "Alternates standing postures with deep restorative relaxation on the mat",
+      "Encourages a slower, more grounded pace during stressful weeks",
+      "Combines slow mindful movement with quiet stillness",
+      "Alternates standing postures with restorative relaxation on the mat",
     ],
-    whoCanJoin: "Students Std 2nd+, corporate executives, educators, anyone battling restless anxiety.",
+    whoCanJoin: "Students Std 2nd+, corporate executives, educators, anyone feeling restless or stressed.",
     setupNeeded: "Yoga mats required. Quiet hall, studio, or open conference space with mats.",
     matRequirement: "Yoga Mat Needed",
     iconName: "cyclic",
@@ -106,18 +106,18 @@ export const serviceSolutions: ServiceSolution[] = [
     id: "yoganidra",
     name: "Yoga Nidra — Yogic Sleep",
     bestFor: "Sleep issues, exam anxiety, mental fatigue",
-    oneLine: "Best for exam anxiety, insomnia & cognitive exhaustion",
+    oneLine: "Best for exam stress, restless nights & tired minds",
     duration: "20–30 MIN",
     whatItIs:
-      "A structured, lying-down or seated guided relaxation. Scientifically researched: 20 minutes of Yoga Nidra provides your autonomic nervous system the physiological recovery equivalent to 2 hours of deep sleep.",
+      "A structured, lying-down or seated guided relaxation. Gentle body-scan and breathing cues help release tension and prepare your mind and body for deeper rest.",
     targetAudience: "Hostel students, night-shift employees, teachers, high-stress teams",
-    outcome: "Restorative deep sleep, decreased exam anxiety, and significantly improved memory recall.",
+    outcome: "Deep relaxation, calmer evenings, and better readiness for sleep.",
     benefits: [
-      "20 minutes yields deep nervous system rejuvenation equal to 2 hours sleep",
-      "Reduces cortisol and activates parasympathetic recovery",
-      "Proven to enhance information consolidation and memory retention before tests",
+      "Helps you step away from busy thoughts and unwind deeply",
+      "Supports calm breathing and physical tension release",
+      "Useful before exams or at the end of demanding workdays",
     ],
-    whoCanJoin: "All age groups (Std 2nd to senior executives). Zero flexibility needed.",
+    whoCanJoin: "All age groups (Std 2nd to senior executives). No prior flexibility needed.",
     setupNeeded: "Quiet room, yoga mats with blankets, or comfortable reclining chairs.",
     matRequirement: "Mats or Chairs",
     iconName: "yoganidra",
@@ -128,19 +128,19 @@ export const serviceSolutions: ServiceSolution[] = [
   {
     id: "tratak",
     name: "Tratak — Jyoti & Bindu Tratak",
-    bestFor: "Lack of focus, mobile addiction, eye strain",
-    oneLine: "Best for mobile distraction, screen fatigue & exam concentration",
+    bestFor: "Lack of focus, mobile distraction, eye strain",
+    oneLine: "Best for screen fatigue, distraction & study concentration",
     duration: "15–20 MIN",
     whatItIs:
-      "Traditional concentrated gazing meditation. Jyoti Tratak uses a steady ghee candle flame; Bindu Tratak uses a calibrated focal dot to train wandering attention into unwavering, one-pointed focus.",
+      "Traditional steady gazing meditation. Jyoti Tratak uses a candle flame; Bindu Tratak uses a simple focal dot to give wandering attention a calm, steady anchor.",
     targetAudience: "Students Std 2nd+, software engineers, IT professionals, design teams",
-    outcome: "Sharper concentration, dramatically less digital distraction, and strengthened eye muscles.",
+    outcome: "Steadier concentration, a break from constant scrolling, and rested eyes.",
     benefits: [
-      "Direct antidote to short-form reel distraction and scattered attention",
-      "Relieves ciliary muscle spasm from 8+ hours on monitors",
-      "Calms racing thoughts and improves sleep onset",
+      "Simple daily practice to step back from phone distraction",
+      "Gives tired eyes a break after long hours on screens",
+      "Helps quiet racing thoughts before study or sleep",
     ],
-    whoCanJoin: "Students Std 2nd+ and working professionals. Highly recommended for exam batches & developers.",
+    whoCanJoin: "Students Std 2nd+ and working professionals. Helpful for exam batches and desk workers.",
     setupNeeded: "Dimly lit room; chairs or seated floor space. Candle stands or focal point cards provided.",
     matRequirement: "No Mat Required",
     iconName: "tratak",
@@ -155,16 +155,16 @@ export const serviceSolutions: ServiceSolution[] = [
     oneLine: "Best for desk workers, teachers & students in uniform",
     duration: "20–30 MIN",
     whatItIs:
-      "Therapeutic yoga stretches conducted entirely while seated on a standard chair. Specifically releases neck stiffness, rounded shoulders, lower back compression, and wrist repetitive strain.",
+      "Gentle yoga stretches done entirely while seated on a standard chair. Targets neck stiffness, rounded shoulders, lower back tightness, and tired wrists.",
     targetAudience: "Corporates, staff rooms, coaching institutes, long study hours",
-    outcome: "Relieves back pain, corrects spinal posture, can be practiced directly in school uniform or office attire.",
+    outcome: "Eases neck and back stiffness; can be practiced in school uniform or office attire.",
     benefits: [
-      "Zero mats or athletic clothing required — practice in uniform or formal attire",
-      "Immediate relief for cervical neck and lower lumbar compression",
-      "Boosts oxygen circulation and alertness without mid-afternoon energy crashes",
+      "No mats or athletic clothing needed — practice in uniform or office wear",
+      "Gentle relief for stiff necks, shoulders, and lower backs",
+      "Refreshes energy during long afternoon work or study blocks",
     ],
     whoCanJoin: "Anyone sitting for more than 4 hours a day.",
-    setupNeeded: "Standard chairs in conference room, classroom, or staff room. Zero mats needed.",
+    setupNeeded: "Standard chairs in conference room, classroom, or staff room. No mats needed.",
     matRequirement: "No Mat Required",
     iconName: "chairyoga",
     videoType: "youtube",
@@ -175,19 +175,19 @@ export const serviceSolutions: ServiceSolution[] = [
     id: "pranayama",
     name: "Breathwork & Pranayama",
     bestFor: "Anxiety, panic before exam/presentation, low energy",
-    oneLine: "Best for panic before exams/presentations & nervous resets",
+    oneLine: "Best for exam nerves, busy meetings & everyday calm",
     duration: "15–25 MIN",
     whatItIs:
-      "Science-backed breathing techniques including Anulom Vilom (alternate nostril), Bhramari (humming frequency), Box Breathing, 4-7-8 calming breath, and mild energizing Bhastrika.",
-    targetAudience: "Students entering exam halls, professionals facing critical meetings, general teams",
-    outcome: "Calms racing pulse and anxiety within 2 minutes; improves blood oxygenation and brain clarity.",
+      "Traditional, approachable breathing techniques including Anulom Vilom (alternate nostril), Bhramari (humming breath), Box Breathing, 4-7-8 breathing, and gentle energizing Bhastrika.",
+    targetAudience: "Students entering exam halls, professionals facing big meetings, general teams",
+    outcome: "Steadier breathing, calmer nerves, and clearer focus.",
     benefits: [
-      "Immediate 2-minute physiological calm button",
-      "Expands respiratory capacity and oxygen delivery to the prefrontal cortex",
-      "100% practical tools students and employees can use privately anywhere",
+      "Easy techniques you can pause and use whenever stress rises",
+      "Builds slow, steady breathing habits and awareness",
+      "Practical tools students and employees can use anywhere",
     ],
     whoCanJoin: "Everyone.",
-    setupNeeded: "Any seated chair or classroom environment. Zero mats needed.",
+    setupNeeded: "Any seated chair or classroom environment. No mats needed.",
     matRequirement: "No Mat Required",
     iconName: "pranayama",
     videoType: "youtube",
@@ -198,18 +198,18 @@ export const serviceSolutions: ServiceSolution[] = [
     id: "suryanamaskar",
     name: "Surya Namaskar — Mindful Flow",
     bestFor: "Overall fitness, morning energy, weight management",
-    oneLine: "Best for morning assembly, corporate wellness & full-body vitality",
+    oneLine: "Best for morning assembly, corporate wellness & full-body mobility",
     duration: "30 MIN",
     whatItIs:
-      "The classical 12-step sequence taught with deliberate breath awareness and structural alignment, avoiding rushed or jerky cardio movements.",
+      "The classical 12-step sequence taught with steady breath awareness and clear alignment, without rushed cardio movements.",
     targetAudience: "School morning assemblies, corporate morning wellness, fitness groups",
-    outcome: "Full-body muscular stretch, enhanced stamina, disciplined breath rhythm, and mental vigor.",
+    outcome: "Full-body stretch, steady stamina, rhythmic breathing, and morning energy.",
     benefits: [
-      "Mobilizes all major joints, hamstrings, spine, and chest",
-      "Naturally elevates metabolism and cardiovascular vitality",
-      "Instills self-discipline and grounded morning routine",
+      "Mobilizes major joints, hamstrings, spine, and chest",
+      "Builds a gentle, consistent morning movement habit",
+      "Encourages steady breathing and upright posture",
     ],
-    whoCanJoin: "Beginners to advanced practitioners.",
+    whoCanJoin: "Beginners to experienced practitioners.",
     setupNeeded: "Yoga mats required. Open floor, studio, or assembly hall with mats.",
     matRequirement: "Yoga Mat Needed",
     iconName: "suryanamaskar",
@@ -230,10 +230,10 @@ export const schoolPrograms = [
     problemSolved: "Pre-exam anxiety, memory blank-outs, sleep deprivation, and nervous restlessness.",
     outcome: "Students feel noticeably calmer, sleep deeply before exam days, and recall learned concepts with ease.",
     features: [
-      "Anti-anxiety emergency breathwork (Box Breathing & Bhramari)",
-      "Neuro-visual coordination drills for sustained study focus",
-      "Guided Yoga Nidra sleep reset (20 mins = 2 hrs deep rest)",
-      "Posture alignment to eliminate study desk neck & back stiffness",
+      "Simple calming breathwork (Box Breathing & Bhramari)",
+      "Gentle eye-rest and concentration exercises for study focus",
+      "Guided Yoga Nidra relaxation for evening wind-down",
+      "Posture alignment to ease study desk neck & back stiffness",
     ],
   },
   {
@@ -243,8 +243,8 @@ export const schoolPrograms = [
     target: "Morning assembly or first-period routine for all classes",
     description:
       "A structured morning sequence building physical posture, reducing smartphone distraction, and sharpening classroom attention span.",
-    problemSolved: "Slouching desks, morning lethargy, scattered attention, and digital screen hangover.",
-    outcome: "Upright spinal posture, active mental engagement, and reduced classroom fidgeting.",
+    problemSolved: "Slouching desks, morning lethargy, scattered attention, and screen fatigue.",
+    outcome: "Upright posture, active engagement, and calmer focus in class.",
     features: [
       "Spinal lengthening & chest opening for alert breathing",
       "Tratak gazing & visual focus exercises",
@@ -258,14 +258,14 @@ export const schoolPrograms = [
     duration: "20 MIN",
     target: "Conducted in Staff Rooms & Common Halls for Faculty",
     description:
-      "Chair-based restorative relief for teachers dealing with prolonged standing, blackboard neck strain, voice fatigue, and administrative burnout.",
-    problemSolved: "Varicose vein pressure, lower back pain, vocal exhaustion, and educator fatigue.",
-    outcome: "Relieved physical pain, rejuvenated energy, and a calm, supportive classroom demeanor.",
+      "Chair-based restorative relief for teachers dealing with prolonged standing, blackboard neck strain, voice fatigue, and workday stress.",
+    problemSolved: "Standing fatigue, lower back pain, vocal exhaustion, and educator stress.",
+    outcome: "Eased physical tension, steadier energy, and a calmer classroom pace.",
     features: [
-      "Staff room chair stretches — zero uniform change required",
+      "Staff room chair stretches — no uniform change required",
       "Shoulder, neck, and wrist release from grading and typing",
-      "Cooling, vocal-restoring Pranayama (Sheetali & Bhramari)",
-      "10-minute micro-relaxation to reset between heavy class periods",
+      "Cooling, gentle Pranayama (Sheetali & Bhramari)",
+      "10-minute relaxation break to reset between heavy class periods",
     ],
   },
 ];
@@ -273,15 +273,15 @@ export const schoolPrograms = [
 export const schoolDeliverables = [
   {
     title: "Pre & Post Feedback Form",
-    desc: "Measured scientific feedback documenting reductions in student anxiety and focus improvements.",
+    desc: "Participant feedback summaries capturing student comfort, stress levels, and focus experience.",
   },
   {
     title: "Official Attendance Report",
-    desc: "Audited session rosters delivered directly to the Principal & Management.",
+    desc: "Session attendance records delivered directly to the Principal & Management.",
   },
   {
     title: "Media Kit for Annual Reports",
-    desc: "High-resolution photos and video clips for your school's annual report, prospectus, and social media.",
+    desc: "Photos and video clips for your school's annual report, prospectus, and social media (with organizer approval).",
   },
   {
     title: "Certificates of Completion",
@@ -296,9 +296,9 @@ export const corporatePrograms = [
     duration: "30 MIN",
     setup: "Conference room or direct desk seating — No mat required",
     description:
-      "Targeted chair ergonomics and yogic stretches releasing cervical neck tension, tight shoulders, and lumbar compression, concluded with a 5-minute eye Tratak to eliminate monitor glare fatigue.",
-    problemSolved: "8–10 hours of screen immobility, tech-neck stiffness, wrist RSI, and 3 PM energy slumps.",
-    outcome: "Immediate postural comfort, reduced screen headaches, and boosted afternoon productivity.",
+      "Seated chair stretches releasing neck tension, tight shoulders, and lower-back stiffness, finished with a 5-minute eye-rest Tratak to ease screen fatigue.",
+    problemSolved: "8–10 hours of screen sitting, neck stiffness, wrist strain, and afternoon slumps.",
+    outcome: "Better seated comfort, eased screen fatigue, and refreshed afternoon focus.",
   },
   {
     id: "productivity-sleep",
@@ -306,9 +306,9 @@ export const corporatePrograms = [
     duration: "60 MIN",
     setup: "Conference room, wellness hall, or hybrid online batch",
     description:
-      "Science-backed autonomic breathwork to down-regulate workplace deadline panic, coupled with guided Yoga Nidra to reset chronic sleep debt.",
-    problemSolved: "Burnout, insomnia, cognitive overload, and preventable sick leaves.",
-    outcome: "Deeper sleep cycles, refreshed morning stamina, and higher emotional equilibrium at work.",
+      "Calm, paced breathwork to settle workday stress, paired with guided Yoga Nidra relaxation to help employees unwind for deeper rest.",
+    problemSolved: "Workday stress, restless sleep, mental fatigue, and burnout.",
+    outcome: "Calmer evenings, steadier morning energy, and clearer focus at work.",
   },
   {
     id: "leadership-focus",
@@ -316,9 +316,9 @@ export const corporatePrograms = [
     duration: "45 MIN",
     setup: "Executive boardrooms, leadership retreats, or off-sites",
     description:
-      "Advanced Tratak gazing meditation and cognitive mindfulness designed specifically for founders, partners, and managers navigating high-stakes strategic choices.",
-    problemSolved: "Executive decision fatigue, mental clutter, reactive impulses, and chronic stress.",
-    outcome: "Laser mental clarity, emotional poise under crisis, and grounded decision-making.",
+      "Guided Tratak gazing meditation and quiet mindfulness designed for founders, partners, and managers navigating busy schedules and constant decisions.",
+    problemSolved: "Decision fatigue, mental clutter, and chronic workplace stress.",
+    outcome: "Clearer focus, steadier composure under pressure, and calmer decision-making.",
   },
 ];
 
@@ -376,7 +376,7 @@ export const programs: Program[] = [
     description:
       "Designed for Std 2nd to 12th. Simple, science-based yoga, breathwork, and Tratak to reduce exam panic and improve sleep and concentration.",
     benefits: [
-      "Zero mats needed — practice in classrooms or assembly halls",
+      "No mats needed — practice in classrooms or assembly halls",
       "Pre/post student feedback & verified attendance reports",
       "Dedicated Teacher Recharge session for staff rooms",
     ],
@@ -400,13 +400,13 @@ export const programs: Program[] = [
   {
     id: "tratak",
     name: "Tratak Focus Workshop",
-    short: "Ancient scientific gazing meditation for laser concentration.",
+    short: "Traditional gazing meditation for steady concentration.",
     description:
-      "Jyoti and Bindu Tratak practice that trains wandering minds, relaxes eye muscles, and counters mobile screen addiction.",
+      "Jyoti and Bindu Tratak practice that trains wandering attention, rests tired eyes, and offers a break from constant screen use.",
     benefits: [
-      "Sharpens study & coding concentration span",
-      "Directly relieves monitor eye strain & headaches",
-      "Calms racing thoughts for restorative deep sleep",
+      "Supports steadier study and work concentration",
+      "Gives tired eyes a break from screen glare",
+      "Helps quiet racing thoughts before rest",
     ],
     level: "Students Std 2nd+ & Professionals",
     image: tratakHero,
@@ -414,12 +414,12 @@ export const programs: Program[] = [
   {
     id: "cyclic",
     name: "Cyclic Meditation (CM)",
-    short: "Moving meditation for high stress, anger and burnout weeks.",
+    short: "Moving meditation for high stress, restlessness, and busy weeks.",
     description:
-      "A guided moving meditation combining gentle postures with keen awareness. Cycles from physical movement to profound mental stillness.",
+      "A guided moving meditation combining gentle postures with quiet awareness. Alternates gentle movement with restful pauses on the mat.",
     benefits: [
-      "Instant physiological calm and reduced emotional reactivity",
-      "Ideal for high-stress exam periods and corporate crunch times",
+      "Encourages a calmer, steadier pace during stressful weeks",
+      "Well suited to busy exam periods and corporate crunch times",
       "Combines standing postures with deep restorative relaxation on the mat",
     ],
     level: "All levels",
@@ -428,13 +428,13 @@ export const programs: Program[] = [
   {
     id: "yoganidra",
     name: "Yoga Nidra — Yogic Sleep",
-    short: "20 minutes of Yoga Nidra = 2 hours of restorative deep sleep.",
+    short: "Guided relaxation to unwind deeply and prepare for rest.",
     description:
-      "Lying down or seated guided conscious relaxation. Proven to reset chronic sleep debt, lower cortisol, and boost memory recall.",
+      "Lying down or seated guided conscious relaxation. Gentle breathing and body-scan cues ease tension and support calmer sleep.",
     benefits: [
-      "Reverses student & employee mental fatigue",
-      "Substantially lowers pre-exam anxiety and insomnia",
-      "Enhances memory consolidation for studies",
+      "Helps ease student and employee mental fatigue",
+      "Supports relaxation before exams and at bedtime",
+      "Simple to follow with no prior experience required",
     ],
     level: "All levels",
     image: yogaNidra,
@@ -442,12 +442,12 @@ export const programs: Program[] = [
   {
     id: "chairyoga",
     name: "Chair Yoga — Desk & Classroom",
-    short: "Yoga done on a chair — zero mats or dress change needed.",
+    short: "Yoga done on a chair — no mats or dress change needed.",
     description:
-      "Targeted stretches releasing cervical neck tension, tight shoulders, and lumbar compression. Perfect for staff rooms and conference rooms.",
+      "Targeted stretches releasing neck tension, tight shoulders, and lower-back stiffness. Well suited to staff rooms and conference rooms.",
     benefits: [
-      "Zero mat setup — practice in uniform or formal attire",
-      "Relieves back pain and corrects spinal posture",
+      "No mat setup — practice in uniform or formal attire",
+      "Eases back tension and encourages upright posture",
       "Quick 20–30 min refresher during busy workdays",
     ],
     level: "All levels",
@@ -460,9 +460,9 @@ export const programs: Program[] = [
     description:
       "Taught with deliberate breath synchronization and alignment. Ideal for morning school assembly or corporate wellness starts.",
     benefits: [
-      "Full-body stretch and metabolic vitality",
-      "Builds daily consistency and disciplined breath",
-      "Strengthens core and improves posture",
+      "Full-body stretch and morning energy",
+      "Builds daily consistency and steady breathing",
+      "Strengthens core and supports upright posture",
     ],
     level: "All levels",
     image: suryaNamaskar,
@@ -486,11 +486,11 @@ export const programs: Program[] = [
     name: "Ashtanga Yoga",
     short: "A dynamic, focused sequence synchronizing breath with movement.",
     description:
-      "A structured, warming practice that builds core strength, stamina, and sharp concentration. Movement and breath link into an uninterrupted rhythm that warms the body and quiets daily mental chatter.",
+      "A structured, warming practice that builds core strength, stamina, and steady concentration. Movement and breath link into an uninterrupted rhythm that warms the body and quiets daily mental chatter.",
     benefits: [
       "Builds functional stamina and muscular tone",
       "Enhances circulation and joint resilience",
-      "Develops deep focus through progressive sequences",
+      "Develops steady focus through progressive sequences",
     ],
     level: "Intermediate",
     image: ashtanga,
@@ -500,11 +500,11 @@ export const programs: Program[] = [
     name: "Meditation & Stillness",
     short: "Quiet, guided sessions to calm an overstimulated mind.",
     description:
-      "A peaceful sanctuary to observe thoughts without feeling overwhelmed by them. Supported by comfortable bolsters and gentle guidance, you discover sustainable inner quiet you can take into everyday life.",
+      "A calm setting to observe thoughts without feeling overwhelmed by them. Supported by comfortable seating and gentle guidance, you build steadier inner quiet you can bring into everyday life.",
     benefits: [
-      "Soothes racing thoughts and cognitive fatigue",
-      "Promotes nervous system recovery and deeper sleep",
-      "Zero experience required — comfortable seated support provided",
+      "Eases racing thoughts and mental fatigue",
+      "Supports relaxation and deeper rest",
+      "No prior experience required — comfortable seated support",
     ],
     level: "All levels",
     image: meditation,
@@ -512,12 +512,12 @@ export const programs: Program[] = [
   {
     id: "pranayama",
     name: "Pranayama (Breathwork)",
-    short: "Traditional conscious breathing to balance your nervous system.",
+    short: "Traditional conscious breathing to steady your pace and mind.",
     description:
-      "Simple yet profound breath control techniques taught step by step. Learn how deliberate breathing directly resets your stress response, expands lung capacity, and grounds volatile energy throughout the day.",
+      "Simple breath practices taught step by step. Learn how slow, deliberate breathing helps settle tension and bring steadiness throughout the day.",
     benefits: [
-      "Directly down-regulates acute stress and tension",
-      "Improves respiratory stamina and mental clarity",
+      "Helps settle stress and everyday tension",
+      "Encourages calm, unhurried breathing habits",
       "Practical daily breathing tools for home or work",
     ],
     level: "All levels",
@@ -530,9 +530,9 @@ export const programs: Program[] = [
     description:
       "Designed specifically for first-timers and those returning after a hiatus. We break down fundamental postures, breathing cues, and safe alignment in small batches where questions are always welcomed.",
     benefits: [
-      "Learn essential postures with zero intimidation",
-      "Small class sizes with personalized teacher adjustments",
-      "Build confidence and flexibility at your natural pace",
+      "Learn essential postures at a comfortable pace",
+      "Small class sizes with attentive teacher cues",
+      "Build confidence and flexibility gradually",
     ],
     level: "Beginner",
     image: beginner,
@@ -617,7 +617,7 @@ export const packages = [
   {
     name: "Drop-in Session",
     note: "Single class",
-    perks: ["Access to any group class", "Mats, props, and herbal tea provided"],
+    perks: ["Access to any group class", "Mats and basic props provided on-site"],
   },
   {
     name: "Flexible Class Pack",
@@ -632,38 +632,13 @@ export const packages = [
   },
 ];
 
-export const testimonials = [
-  {
-    name: "Meera K.",
-    role: "Practicing Hatha for 8 months",
-    quote:
-      "Before IRA's yoga house, I used to feel intimidated by fitness studios. Here, there are no mirrors, no comparison, and no rush. My posture has improved dramatically and my lower back ache is finally gone.",
-  },
-  {
-    name: "Arjun P.",
-    role: "Beginner Series Graduate",
-    quote:
-      "I walked in unable to touch my toes. The instructors offered modifications for every single posture with patience. It is the only hour in my busy week where my phone is off and my mind is completely quiet.",
-  },
-  {
-    name: "Ananya S.",
-    role: "Pranayama & Meditation",
-    quote:
-      "The breathwork taught here changed my sleep within two weeks. Learning how to breathe diaphragmatically when work gets stressful has been the best wellness gift I've given myself.",
-  },
-  {
-    name: "Rohit D.",
-    role: "Ashtanga Practitioner",
-    quote:
-      "Clear, observant teaching with serious attention to anatomy and breath pacing. The studio atmosphere is warm, serene, and deeply authentic.",
-  },
-  {
-    name: "Kavita M.",
-    role: "Personalized Sessions",
-    quote:
-      "The private sessions gave me the individual guidance I needed after a knee strain. The teacher tailored each session to strengthen supporting muscles safely.",
-  },
-];
+export type Testimonial = {
+  name: string;
+  role: string;
+  quote: string;
+};
+
+export const testimonials: Testimonial[] = [];
 
 export const instructors = [
   {
@@ -674,12 +649,12 @@ export const instructors = [
   {
     name: "Senior Guide",
     focus: "Ashtanga Vinyasa & Breath Rhythm",
-    bio: "Guiding dynamic, flow-based sequences synchronised with breath cadence to build physical stamina and unwavering concentration.",
+    bio: "Guiding dynamic, flow-based sequences synchronized with breath cadence to build stamina and steady focus.",
   },
   {
     name: "Mindfulness Teacher",
     focus: "Pranayama & Meditation",
-    bio: "Holding quiet, supportive space for nervous system regulation, restorative breathwork, and mindful observation.",
+    bio: "Holding quiet, supportive space for calming breathwork, relaxation, and mindful observation.",
   },
 ];
 

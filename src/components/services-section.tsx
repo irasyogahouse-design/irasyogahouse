@@ -120,19 +120,18 @@ export function ServicesSection() {
           {/* Seamless Typographic Eyebrow (No Clunky White Box) */}
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#777B50]">
             <FlaticonLotus className="size-4 shrink-0" color="#B69A58" aria-hidden="true" />
-            <span>Problem → Solution Architecture</span>
+            <span>Practical Practices</span>
           </div>
 
           <h2 className="mt-4 font-['Cormorant_Garamond',Georgia,serif] text-3xl font-bold tracking-tight text-[#142F1C] sm:text-4xl lg:text-5xl">
-            Science-Based Wellness That Delivers Measurable Results
+            Simple Yoga &amp; Breathwork for Everyday Challenges
           </h2>
 
           <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#4E5C48]">
-            No confusing jargon — just clear, practical practices designed specifically so both a
-            <strong className="text-[#142F1C] font-semibold"> School Principal </strong>
-            and an
-            <strong className="text-[#142F1C] font-semibold"> HR Manager </strong>
-            can evaluate the outcome in 10 seconds.
+            Clear, structured sessions built around the needs of{" "}
+            <strong className="text-[#142F1C] font-semibold">schools</strong>,{" "}
+            <strong className="text-[#142F1C] font-semibold">workplace teams</strong>, and
+            individual practitioners.
           </p>
         </div>
 

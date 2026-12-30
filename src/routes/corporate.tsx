@@ -41,7 +41,7 @@ export const Route = createFileRoute("/corporate")({
       {
         property: "og:description",
         content:
-          "Help your team overcome screen fatigue, chronic neck pain, and burnout. Zero mats, fast measurable results.",
+          "Help your team ease screen fatigue, neck tension, and workday stress. No mats needed, practical seated sessions.",
       },
       { property: "og:url", content: "https://irasyogahouse.vercel.app/corporate" },
       { property: "og:type", content: "website" },
@@ -60,7 +60,7 @@ function CorporatePage() {
       <PageHero
         eyebrow="For Corporate & IT Teams"
         title="Yoga at Workplace: De-Stress Without Leaving Your Desk"
-        intro="Long desk sitting, monitor glare, and deadline stress quietly drain team morale and productivity. We deliver science-based chair yoga, breathwork, and Tratak that re-energizes employees in 30 minutes with zero equipment."
+        intro="Long desk hours, screen glare, and deadline stress drain team energy and focus. We lead practical chair yoga, breathwork, and Tratak sessions that fit into 30 minutes with no special equipment."
         image={corporateHero}
         imageAlt="Professionals practicing seated desk yoga and neck release in a modern sunlit office"
         quote="Relieve tech-neck and workplace burnout in 30 minutes without changing clothes."
@@ -115,8 +115,8 @@ function CorporatePage() {
                 causes of corporate burnout and avoidable sick leaves. 
               </p>
               <p className="mt-3 text-base leading-relaxed text-[#4E5C48]">
-                Coffee only masks fatigue. Our targeted 30-minute chair yoga and neuro-respiratory breathwork
-                rebalances oxygen flow, relieves physical stiffness, and restores calm mental sharpness.
+                Coffee only masks fatigue. A short 30-minute session of seated chair yoga and slow
+                breathing eases stiffness and helps your team return to work feeling refreshed.
               </p>
             </div>
 
@@ -186,7 +186,7 @@ function CorporatePage() {
 
                 <div className="mt-8 pt-5 border-t border-[#B69A58]/20">
                   <p className="text-xs font-medium text-[#285732]">
-                    <strong>Measurable Outcome:</strong> {p.outcome}
+                    <strong>Expected Outcome:</strong> {p.outcome}
                   </p>
                   <Button
                     variant="pill"
@@ -271,8 +271,8 @@ function CorporatePage() {
               What Your HR Team Receives with Every Session
             </h3>
             <p className="mt-2 text-sm max-w-xl mx-auto text-[#4E5C48]">
-              Audited employee feedback summary, high-res engagement photos for LinkedIn/Internal comms,
-              and concrete metrics demonstrating wellness ROI.
+              Participant feedback summary and session photos for your internal updates or team
+              communications, where agreed in the workshop plan.
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-4">

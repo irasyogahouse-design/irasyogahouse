@@ -39,7 +39,7 @@ export const Route = createFileRoute("/about")({
       {
         property: "og:description",
         content:
-          "We founded IRA's yoga house as an antidote to frantic, high-stress living. Discover our patient, breath-led approach.",
+          "Discover the patient, breath-led approach behind IRA's yoga house for schools, teams, and everyday practitioners.",
       },
       { property: "og:url", content: "https://irasyogahouse.vercel.app/about" },
       { property: "og:type", content: "website" },
@@ -49,7 +49,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "twitter:description",
         content:
-          "We founded IRA's yoga house as an antidote to frantic, high-stress living. Discover our patient, breath-led approach.",
+          "Discover the patient, breath-led approach behind IRA's yoga house for schools, teams, and everyday practitioners.",
       },
       { name: "twitter:image", content: "https://irasyogahouse.vercel.app/assets/pranayama.jpg" },
     ],
@@ -68,17 +68,17 @@ const approach = [
   {
     icon: Feather,
     title: "Patience Before Depth",
-    text: "We never force the body into rigid aesthetic shapes. We adapt postures around your unique skeletal structure, honoring comfort and joint ease over aggressive stretching.",
+    text: "We never force the body into rigid shapes. Postures are adapted around your comfort and mobility, favoring steady ease over aggressive stretching.",
   },
   {
     icon: Compass,
     title: "Breath as the Living Anchor",
-    text: "If breath becomes shallow or strained, the pose has gone too far. Every movement is synchronized with steady, rhythmic breathing that regulates your nervous system.",
+    text: "If breath becomes shallow or strained, the pose has gone too far. Movement stays paired with calm, steady breathing.",
   },
   {
     icon: Sprout,
     title: "No Performance, No Competition",
-    text: "No mirrors to induce comparison, no performance pressure, and no rush to 'level up.' Simply a quiet, non-judgmental space to listen to your body and grow steadily.",
+    text: "No mirrors, no comparison, and no rush to 'level up.' Just a quiet, welcoming space to listen to your body and build a sustainable habit.",
   },
 ];
 
@@ -89,8 +89,8 @@ function About() {
     <>
       <PageHero
         eyebrow="Our Story & Vision"
-        title="An unhurried sanctuary in a restless world"
-        intro="IRA's yoga house was created as an intentional counterweight to modern hurry. A place where you can pause, drop your shoulders, and breathe without expectation."
+        title="A calm space to pause, breathe, and reset"
+        intro="IRA's yoga house was built for busy students, working professionals, and everyday practitioners who want simple, practical yoga without rush or pressure."
       />
 
       {/* Story Narrative */}
@@ -113,19 +113,17 @@ function About() {
             title="Created for real bodies, real stress, and lasting calm"
           />
           <p>
-            In a world that continually demands more speed, more output, and more endurance, our
-            bodies bear the cost: tight shoulders, restless minds, shallow breathing, and chronic
-            exhaustion.
+            Long hours at desks, constant screens, and heavy schedules take a toll: tight
+            shoulders, restless minds, shallow breathing, and poor sleep.
           </p>
           <p>
-            We opened <strong className="font-medium text-foreground">IRA&apos;s yoga house</strong>{" "}
-            to offer something fundamentally different: a warm sanctuary where movement is
-            unhurried, breath is honored, and you are welcomed exactly as you are.
+            We started <strong className="font-medium text-foreground">IRA&apos;s yoga house</strong>{" "}
+            to keep yoga approachable: steady pacing, clear cues, and practices you can actually
+            use between classes or meetings.
           </p>
           <p>
             Whether you are stepping onto a mat for the very first time or returning after years
-            away, our classes provide grounded, anatomically conscious guidance with small batch
-            sizes, so you are never lost in a crowd.
+            away, our small-group and on-site sessions give you clear, attentive guidance.
           </p>
 
           <div className="pt-2">
@@ -151,7 +149,7 @@ function About() {
             eyebrow="Our Teaching Philosophy"
             title="How we guide every session"
             center
-            intro="Yoga is not about touching your toes. It is about what you discover on the way down."
+            intro="Yoga is not about touching your toes. It is about how you feel and breathe along the way."
           />
           <ul className="mt-16 grid gap-6 md:grid-cols-3">
             {approach.map(({ icon: Icon, title, text }) => (
@@ -175,30 +173,28 @@ function About() {
           <div>
             <SectionHeading
               eyebrow="The Practice Environment"
-              title="A sensory sanctuary designed to soothe"
+              title="A calm setting built for focus"
             />
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              Every detail in IRA&apos;s yoga house has been intentionally chosen to help your body
-              down-regulate from the moment you begin your practice:
+              Every session is kept simple and distraction-free so you can settle into your
+              practice right away:
             </p>
             <ul className="mt-6 grid gap-3.5 text-sm text-foreground/80">
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="size-4 text-olive shrink-0 mt-0.5" />
-                <span>
-                  Calming natural ambiance and gentle daylight filtered through linen curtains
-                </span>
+                <span>Quiet, comfortable space suited for seated or floor-based practice</span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="size-4 text-olive shrink-0 mt-0.5" />
-                <span>Zero digital clutter, notification chimes, or blaring background music</span>
+                <span>No phone interruptions, loud music, or rushed transitions</span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="size-4 text-olive shrink-0 mt-0.5" />
-                <span>Organic cotton bolsters, natural cork blocks, and sanitized practice mats</span>
+                <span>Clean mats and basic props arranged for mat-based sessions</span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="size-4 text-olive shrink-0 mt-0.5" />
-                <span>Fresh warm herbal infusion served before and after morning practices</span>
+                <span>A few quiet minutes to settle in before and unwind after each class</span>
               </li>
             </ul>
           </div>

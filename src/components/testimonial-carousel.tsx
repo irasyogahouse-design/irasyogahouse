@@ -9,11 +9,13 @@ import {
 import { testimonials } from "@/data/site";
 
 export function TestimonialCarousel() {
+  if (testimonials.length === 0) return null;
+
   return (
     <Carousel
       opts={{ align: "start", loop: true }}
       className="mx-auto"
-      aria-label="Sample testimonials"
+      aria-label="Student testimonials"
     >
       <CarouselContent>
         {testimonials.map((t, i) => (
