@@ -27,7 +27,7 @@ export const Route = createFileRoute("/corporate")({
       {
         name: "description",
         content:
-          "Desk de-stress, burnout reduction, and sleep breathwork for corporate & IT teams. Zero mats needed. Conducted in English, Hindi & Marathi in Pune & online.",
+          "Desk de-stress, burnout reduction, and sleep breathwork for corporate & IT teams. Zero mats needed. Conducted in English & Hindi in Pune & online.",
       },
       {
         name: "keywords",
@@ -93,11 +93,7 @@ function CorporatePage() {
           </span>
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="size-3.5 text-[#285732]" />
-            HR Impact Reports
-          </span>
-          <span className="flex items-center gap-1.5">
-            <CheckCircle2 className="size-3.5 text-[#285732]" />
-            English, Hindi &amp; Marathi
+            English &amp; Hindi
           </span>
         </div>
       </PageHero>
@@ -136,7 +132,7 @@ function CorporatePage() {
               </div>
               <div className="flex items-center gap-3">
                 <CheckCircle2 className="size-5 text-[#285732] shrink-0" />
-                <span className="text-sm font-semibold text-[#142F1C]">Multilingual: English, Hindi &amp; Marathi</span>
+                <span className="text-sm font-semibold text-[#142F1C]">Bilingual: English &amp; Hindi</span>
               </div>
               <div className="flex items-center gap-3">
                 <CheckCircle2 className="size-5 text-[#285732] shrink-0" />

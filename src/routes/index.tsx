@@ -6,7 +6,6 @@ import {
   User,
   Eye,
   CheckCircle2,
-  ShieldCheck,
   FileCheck2,
   Languages,
   Award,
@@ -44,7 +43,7 @@ export const faqs = [
   },
   {
     q: "What languages are the sessions conducted in?",
-    a: "Sessions can be seamlessly delivered in English, Hindi, Marathi, or a bilingual mix depending on your student or employee preference.",
+    a: "Sessions can be seamlessly delivered in English, Hindi, or a bilingual mix depending on your student or employee preference.",
   },
   {
     q: "Can we book a single trial demo session first?",
@@ -169,7 +168,7 @@ function Home() {
             </div>
 
             {/* Institutional Trust Highlights */}
-            <div className="mt-10 grid grid-cols-2 gap-3.5 border-t border-[#B69A58]/30 pt-6 sm:mt-12 sm:grid-cols-4 sm:gap-4">
+            <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-[#B69A58]/30 pt-6 sm:mt-12 sm:gap-x-6">
               <div className="flex items-center gap-2 text-xs font-medium text-[#142F1C]">
                 <CheckCircle2 className="size-4 text-[#285732] shrink-0" />
                 <span>No mats required</span>
@@ -177,10 +176,6 @@ function Home() {
               <div className="flex items-center gap-2 text-xs font-medium text-[#142F1C]">
                 <FileCheck2 className="size-4 text-[#285732] shrink-0" />
                 <span>Reports &amp; Certificates</span>
-              </div>
-              <div className="flex items-center gap-2 text-xs font-medium text-[#142F1C]">
-                <ShieldCheck className="size-4 text-[#285732] shrink-0" />
-                <span>Zero yoga jargon</span>
               </div>
               <div className="flex items-center gap-2 text-xs font-medium text-[#142F1C]">
                 <Languages className="size-4 text-[#285732] shrink-0" />
@@ -279,8 +274,8 @@ function Home() {
                   Yoga at Workplace
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#4E5C48]">
-                  Zero mat desk yoga, burnout recovery, and sleep breathwork. Delivered in English,
-                  Hindi &amp; Marathi.
+                  Zero mat desk yoga, burnout recovery, and sleep breathwork. Delivered in English
+                  &amp; Hindi.
                 </p>
               </div>
               <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-[#183820]">

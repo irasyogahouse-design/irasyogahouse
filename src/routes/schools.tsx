@@ -117,10 +117,6 @@ function SchoolsPage() {
           </span>
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="size-3.5 text-[#285732]" />
-            Pre/Post Feedback &amp; Reports
-          </span>
-          <span className="flex items-center gap-1.5">
-            <CheckCircle2 className="size-3.5 text-[#285732]" />
             Std 2nd to 12th &amp; Staff
           </span>
           <span className="flex items-center gap-1.5">

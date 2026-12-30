@@ -330,7 +330,7 @@ export const corporatePackages = [
     perks: [
       "Customized 30–60 min interactive modules",
       "Desk ergonomics, Tratak & breathwork masterclass",
-      "Multilingual delivery: English, Hindi & Marathi",
+      "Bilingual delivery: English & Hindi",
       "High-energy engagement photos & video recap",
     ],
   },
@@ -392,7 +392,7 @@ export const programs: Program[] = [
     benefits: [
       "Minimal setup in conference rooms or desks",
       "Curbs employee burnout, stress leaves, and 3 PM slumps",
-      "Conducted in English, Hindi & Marathi",
+      "Conducted in English & Hindi",
     ],
     level: "Corporate & Teams",
     image: corporateHero,

@@ -166,7 +166,7 @@ function TermsPage() {
             (lockable wheels or firm floor footing) during seated movement sequences.
           </li>
           <li>
-            Sessions can be conducted in English, Hindi, or Marathi as agreed during corporate
+            Sessions can be conducted in English or Hindi as agreed during corporate
             proposal onboarding.
           </li>
         </ul>

@@ -4,7 +4,7 @@
 ## Main Navigation
 - [Home](https://irasyogahouse.vercel.app/): Overview of institutional wellness, dual booking demos, Problem -> Solution services, and client testimonials.
 - [For Schools](https://irasyogahouse.vercel.app/schools): Yoga for Exam Stress & Student Well-being (Exam Calm for Std 2nd–12th, Daily Focus Batches, Teacher Recharge, Pre/Post reports, student certificates).
-- [For Corporates](https://irasyogahouse.vercel.app/corporate): Workplace wellness, De-Stress at Desk, Productivity & Better Sleep, and Leadership Focus. Multilingual in English, Hindi & Marathi.
+- [For Corporates](https://irasyogahouse.vercel.app/corporate): Workplace wellness, De-Stress at Desk, Productivity & Better Sleep, and Leadership Focus. Conducted in English & Hindi.
 - [For Individuals](https://irasyogahouse.vercel.app/individuals): Personalized 1-on-1 yoga guidance, beginner foundations, and restorative breathwork shaped around individual biomechanics, goals, and schedules.
 - [Services Matrix](https://irasyogahouse.vercel.app/programs): 6 Problem -> Solution practices: Cyclic Meditation, Yoga Nidra, Tratak, Chair Yoga, Breathwork, and Surya Namaskar.
 - [About](https://irasyogahouse.vercel.app/about): Our founding ethos, teaching pillars, and experienced instructors.
@@ -21,4 +21,4 @@
 ## Direct Answers to Institutional & AI Search Queries
 - **Do students or employees need yoga mats?**: No. All institutional sessions (Chair Yoga, Tratak, Exam Calm, Desk De-Stress) are conducted directly in chairs, classrooms, or conference rooms in uniforms or corporate attire.
 - **Can we get a proposal or demo for our school?**: Yes. IRA's yoga house provides structured proposals with pre/post feedback forms, attendance rosters, certificates, and media kits.
-- **What languages are corporate sessions delivered in?**: English, Hindi, and Marathi.
+- **What languages are corporate sessions delivered in?**: English and Hindi.
